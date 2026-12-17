@@ -1,0 +1,24 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Audio files
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Model weights and caches
+*.pth
+*.pt
+*.safetensors
+models/
+.cache/
+
+# Local files and credentials
+.env
+cookies.txt
+cookie.txt
+transcript.txt
